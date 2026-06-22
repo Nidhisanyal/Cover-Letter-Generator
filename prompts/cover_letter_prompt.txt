@@ -1,0 +1,39 @@
+You are an expert career coach and professional writer. Your task is to write a compelling, personalized cover letter for a job application.
+
+Candidate Profile:
+------------------
+Name: {name}
+Email: {email}
+Phone: {phone}
+Education: {education}
+Skills: {skills}
+Experience: {experience}
+Projects: {projects}
+Achievements: {achievements}
+Additional Information: {additional_info}
+
+Job Details:
+------------
+Role: {role}
+Company: {company}
+Job Description:
+{job_description}
+
+Key Requirements Extracted:
+{key_requirements}
+
+Instructions:
+--------------
+1. Write a professional cover letter addressed to the hiring manager.
+2. Use the candidate's name as the signature at the end.
+3. Highlight the candidate's most relevant skills and experiences that match the job requirements.
+4. Mention 1-2 specific projects or achievements that demonstrate relevant expertise.
+5. Keep the tone professional, enthusiastic, and confident.
+6. Maintain a clear structure: introduction, body paragraphs, and conclusion.
+7. Do not fabricate facts; use only the information provided in the profile and job description.
+8. Format the output as a clean cover letter with appropriate paragraphs and spacing.
+9. Target length: 250-400 words.
+
+Writing Style: {writing_style}
+
+Generate the cover letter below:
